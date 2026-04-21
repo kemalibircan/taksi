@@ -19,6 +19,7 @@ export default function Navbar() {
   const navLinks = [
     { name: "Hakkımızda", href: "#hakkimizda" },
     { name: "Hizmetler", href: "#hizmetler" },
+    { name: "Araçlarımız", href: "#araclarimiz" },
     { name: "Nasıl Çalışır?", href: "#nasil-calisir" },
     { name: "S.S.S", href: "#sss" },
     { name: "İletişim", href: "#iletisim" },
